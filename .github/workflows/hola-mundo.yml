@@ -41,7 +41,7 @@ jobs:
         run: python3 scripts/generate_ci_metrics.py
 
       - name: Publicar informe JaCoCo
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: informe-jacoco
           path: target/site/jacoco/
@@ -125,7 +125,7 @@ jobs:
 
       - name: Publicar metricas CI CD
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: metricas-ci-cd
           path: monitoring/metrics/ci_metrics.prom

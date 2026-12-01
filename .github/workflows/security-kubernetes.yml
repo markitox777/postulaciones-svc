@@ -83,7 +83,7 @@ jobs:
           sha256sum imagen.tar.gz > imagen.sha256
 
       - name: Transferir imagen auditada
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: imagen-auditada
           path: imagen-auditada/
@@ -92,7 +92,7 @@ jobs:
 
       - name: Publicar informes de seguridad
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: informes-seguridad
           path: auditoria-*.txt
@@ -198,7 +198,7 @@ jobs:
 
       - name: Publicar evidencias
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: evidencias-kubernetes
           path: evidencias/
